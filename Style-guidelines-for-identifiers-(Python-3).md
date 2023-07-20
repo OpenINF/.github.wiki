@@ -29,12 +29,12 @@ more meaningful.
 
 Table 2.2.1: Use meaningful variable names.
 
-| Purpose                                                      | Less meaningful names   | More meaningful names                               |
-| ------------------------------------------------------------ | ----------------------- | --------------------------------------------------- |
-| The number of students attending UCLA                        | ucla<br />num<br />nu   | num_students_UCLA                                   |
-| The size of a television set measured as its diagonal length | sz_tv<br />size         | diagonal_tv_size_inches                             |
-| The word for the ratio of a circle's circumference/diameter  | p                       | pi                                                  |
-| The number of jelly beans in a jar, as guessed by a user     | guess<br />num<br />njb | num_guessed_jelly_beans<br />user_guess_jelly_beans |
+| Purpose                                                      | Less meaningful names                                          | More meaningful names                                                         |
+| ------------------------------------------------------------ | -------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| The number of students attending UCLA                        | <code>ucla</code><br /><code>num</code><br /><code>nu</code>   | <code>num_students_ucla</code><br /><code>qty_ucla_student_body_pop</code>    |
+| The size of a television set measured as its diagonal length | <code>sz_tv</code><br /><code>size</code>                      | <code>diagonal_tv_size_inches</code>                                          |
+| The word for the ratio of a circle's circumference/diameter  | <code>p</code>                                                 | <code>pi</code>                                                               |
+| The number of jelly beans in a jar, as guessed by a user     | <code>guess</code><br /><code>num</code><br /><code>njb</code> | <code>num_guessed_jelly_beans</code><br /><code>user_guess_jelly_beans</code> |
 
 <span class="title">Feedback?</span>
 
